@@ -1,0 +1,11 @@
+node_modules
+dist
+build
+coverage
+.vite
+.turbo
+.cache
+.DS_Store
+/*.log
+e2e
+.vscode

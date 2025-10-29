@@ -1,0 +1,10 @@
+{
+    "editor.tabSize": 4,
+    "editor.detectIndentation": false,
+    // Use ESLint to fix problems on save
+    "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": true
+    },
+    // keep consistent EOL
+    "files.eol": "\n"
+}

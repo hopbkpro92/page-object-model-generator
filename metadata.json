@@ -1,0 +1,5 @@
+{
+    "name": "Smart Page Object Model Generator",
+    "description": "An intelligent tool that takes a URL and generates a Page Object Model (POM) for Playwright automation testing. Users can select between TypeScript and Java, and customize the output to include action methods, dynamic locators, or ignore specific sections.",
+    "requestFramePermissions": []
+}
